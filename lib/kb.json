@@ -1,0 +1,94 @@
+[
+  {
+    "id": "about",
+    "title": "What is Alumnx",
+    "tags": [
+      "alumnx",
+      "about",
+      "company",
+      "platform"
+    ],
+    "text": "Alumnx is an AI-powered alumni and careers platform that helps institutions engage alumni and helps students and graduates discover jobs, mentorship, and career opportunities through their alumni network."
+  },
+  {
+    "id": "fde-hunt",
+    "title": "FDE Talent Hunt",
+    "tags": [
+      "fde",
+      "talent hunt",
+      "internship",
+      "challenge",
+      "deadline"
+    ],
+    "text": "The Alumnx FDE Talent Hunt launched 29 Dec 2026. Architecture submission runs 29 Dec to 2 Jan and claims free API credits, with the key shared within 12 hours. Final submission is 3 Jan 2027, 23:59 IST, with a GitHub repo URL, deployed application URL, and a 2-3 minute explanation video, all mandatory. Top 2 win a paid 2-month FDE internship announced 7 Jan and beginning 8 Jan, full-time in person in Hyderabad. Next 3 get a referral, top 10 get an interview call, and every participant gets a certificate."
+  },
+  {
+    "id": "jobs",
+    "title": "Jobs on Alumnx",
+    "tags": [
+      "jobs",
+      "apply",
+      "career",
+      "opening",
+      "resume"
+    ],
+    "text": "Candidates can search jobs on Alumnx by keyword or by uploading a resume. The agent matches resume skills against open roles and ranks them with an explainable score covering skill overlap, experience fit, and location preference. The agent only searches jobs; it never posts jobs."
+  },
+  {
+    "id": "alumni",
+    "title": "Alumni network",
+    "tags": [
+      "alumni",
+      "mentor",
+      "mentorship",
+      "network"
+    ],
+    "text": "Alumnx connects students with alumni for mentorship, referrals, career guidance, and community events. Institutions use Alumnx to keep alumni data updated and run engagement campaigns."
+  },
+  {
+    "id": "pricing",
+    "title": "Pricing",
+    "tags": [
+      "price",
+      "pricing",
+      "cost",
+      "plan",
+      "subscription"
+    ],
+    "text": "Alumnx pricing for institutions is shared by the Alumnx team on request. Students and job seekers can use job search and resume matching without paying the agent."
+  },
+  {
+    "id": "support",
+    "title": "Support",
+    "tags": [
+      "support",
+      "help",
+      "contact",
+      "email"
+    ],
+    "text": "For FDE Talent Hunt clarifications, participants can ask in the WhatsApp group between 29 Dec and 3 Jan, and join the live session with Vijender daily 8:30-9:00 PM IST. The problem statement is given on the registration confirmation screen and by email."
+  },
+  {
+    "id": "privacy",
+    "title": "Privacy",
+    "tags": [
+      "privacy",
+      "data",
+      "resume data",
+      "gdpr"
+    ],
+    "text": "Resumes uploaded to this demo agent are parsed in memory to extract skills for job matching and are not stored on disk. Analytics store question type, token counts, cost, and feedback, not resume contents."
+  },
+  {
+    "id": "agent",
+    "title": "This agent",
+    "tags": [
+      "agent",
+      "chatbot",
+      "how",
+      "work",
+      "knowledge base"
+    ],
+    "text": "This agent answers only from the Alumnx Knowledge Base and declines questions the Knowledge Base does not cover. Every answer logs token usage and estimated cost per stage, and users can rate each answer Happy, Neutral, or Not happy."
+  }
+]
